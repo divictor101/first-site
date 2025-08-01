@@ -1,0 +1,84 @@
+.n{
+    background-color: rgba(0, 0, 0, 0.842);
+    padding: 10px;
+    height: 10vh;
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    
+}
+body {
+    overflow-x: hidden;
+}
+.nn{
+    height: 10vh;
+}
+.search{
+    background-color: rgba(200, 200, 200, 9);
+    border: solid 1px black;
+    border-radius: 30px;
+    padding: 8px;
+}
+.se{
+    background-color: rgba(12, 12, 12, 0);
+    border: none;
+}
+.see{
+    border-left: solid 1px;
+    padding: 10px;
+    padding-right: 1%;
+    background-color: aliceblue;
+    border-bottom-right-radius: 40px;
+}
+.btnn {
+    border-bottom-right-radius: 25px;
+    border-top-right-radius: 25px;
+    border: solid 1px gray;
+    padding-right: 5%;
+    background-color: rgba(58, 55, 55, 0.753);
+    color: gray;
+}
+.sea{
+    border-bottom-left-radius: 25px;
+    border-top-left-radius: 25px;
+    border: solid 1px gray;
+    padding: 9px;
+    width: 80%;
+    background-color: black;
+    color: gray;
+}
+.mic{
+    background-color: rgba(58, 55, 55, 0.349);
+    color: white;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 90%;
+    font-size: 25px;
+    border: solid 1px gray;
+}
+.plu{
+    background-color: rgba(58, 55, 55, 0.349);
+    color: white;
+    border: solid 1px gray;
+    padding: 7px;
+    padding-left: 10%;
+    padding-right: 10%;
+    border-radius: 70px;
+}
+.pluu{
+    background-color: rgba(58, 55, 55, 0);
+    color: white;
+    border: none;
+    margin-left: 5%;
+    font-size: 25px;
+}
+.pic{
+    border-radius: 100%;
+    width: 40px;
+}
+.vie{
+    color: gray;
+}
+.image{
+    border-radius: 15px;
+}
